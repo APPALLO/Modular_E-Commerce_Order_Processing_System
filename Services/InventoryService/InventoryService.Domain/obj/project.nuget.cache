@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "6LNXxAjAMbU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sakar\\Desktop\\Klasörler\\C#Proje\\Modular_E-Commerce_Order_Processing_System\\Services\\InventoryService\\InventoryService.Domain\\InventoryService.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sakar\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\sakar\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\sakar\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

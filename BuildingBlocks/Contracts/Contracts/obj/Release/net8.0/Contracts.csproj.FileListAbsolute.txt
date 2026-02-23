@@ -1,0 +1,12 @@
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\bin\Release\net8.0\Contracts.deps.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\bin\Release\net8.0\Contracts.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\bin\Release\net8.0\Contracts.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\Contracts.AssemblyInfoInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\Contracts.AssemblyInfo.cs
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\Contracts.csproj.CoreCompileInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\Contracts.sourcelink.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\Contracts.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\refint\Contracts.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\Contracts.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\Contracts\Contracts\obj\Release\net8.0\ref\Contracts.dll

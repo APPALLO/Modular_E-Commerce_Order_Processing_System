@@ -1,0 +1,12 @@
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\bin\Release\net8.0\InventoryService.Domain.deps.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\bin\Release\net8.0\InventoryService.Domain.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\bin\Release\net8.0\InventoryService.Domain.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\InventoryService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\InventoryService.Domain.AssemblyInfoInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\InventoryService.Domain.AssemblyInfo.cs
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\InventoryService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\InventoryService.Domain.sourcelink.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\InventoryService.Domain.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\refint\InventoryService.Domain.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\InventoryService.Domain.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\InventoryService\InventoryService.Domain\obj\Release\net8.0\ref\InventoryService.Domain.dll

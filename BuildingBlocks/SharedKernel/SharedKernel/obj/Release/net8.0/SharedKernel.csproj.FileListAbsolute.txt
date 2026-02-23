@@ -1,0 +1,16 @@
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\bin\Release\net8.0\SharedKernel.deps.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\bin\Release\net8.0\SharedKernel.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\bin\Release\net8.0\SharedKernel.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\bin\Release\net8.0\Contracts.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\bin\Release\net8.0\Contracts.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.csproj.AssemblyReference.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.AssemblyInfoInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.AssemblyInfo.cs
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.sourcelink.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKe.80CED6BF.Up2Date
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\refint\SharedKernel.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\SharedKernel.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\BuildingBlocks\SharedKernel\SharedKernel\obj\Release\net8.0\ref\SharedKernel.dll

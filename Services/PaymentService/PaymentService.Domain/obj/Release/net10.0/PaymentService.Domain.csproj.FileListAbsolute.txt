@@ -1,0 +1,12 @@
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\bin\Release\net10.0\PaymentService.Domain.deps.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\bin\Release\net10.0\PaymentService.Domain.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\bin\Release\net10.0\PaymentService.Domain.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\PaymentService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\PaymentService.Domain.AssemblyInfoInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\PaymentService.Domain.AssemblyInfo.cs
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\PaymentService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\PaymentService.Domain.sourcelink.json
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\PaymentService.Domain.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\refint\PaymentService.Domain.dll
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\PaymentService.Domain.pdb
+C:\Users\sakar\Desktop\Klasörler\C#Proje\Modular_E-Commerce_Order_Processing_System\Services\PaymentService\PaymentService.Domain\obj\Release\net10.0\ref\PaymentService.Domain.dll
